@@ -1,0 +1,117 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>帝國的控制面板｜史料行動課</title>
+<style>:root{color-scheme:dark;--bg:#101f2a;--surface:#142f3c;--edge:#547380;--light:#eff7f4;--soft:#bed3da;--accent:#ffe2a7;--mark:#9be7d7;--paper:#fff3d6;--ink:#142c33;--bad:#ffc8a7}body[data-theme=indigo]{--bg:#1c2036;--surface:#282f4b;--edge:#697296;--light:#f5f4fd;--soft:#d1d5ec;--accent:#f9d5ad;--mark:#c0dbff}body[data-theme=forest]{--bg:#112923;--surface:#1c3b34;--edge:#587e6d;--light:#f4f9ef;--soft:#c4d9cb;--accent:#ffe2a7;--mark:#bcf2c9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--light);font:17px/1.65 "Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.17em}button,input,select,textarea{font:inherit}button,select,summary{cursor:pointer}button,select,textarea,a,input,summary{touch-action:manipulation}:focus-visible{outline:3px solid #ffb469;outline-offset:4px}.skip{position:absolute;left:1em;top:-100px}.skip:focus{top:1em;background:var(--paper);color:var(--ink);z-index:4;padding:5px}.wrap{max-width:1110px;margin:auto;padding-inline:clamp(14px,4vw,36px)}.hero{background:radial-gradient(ellipse at 78% 20%,var(--edge),transparent 56%),linear-gradient(140deg,var(--surface),var(--bg));border-bottom:1px solid var(--edge)}.hero-inner{display:grid;grid-template-columns:1.4fr .6fr;align-items:center;gap:22px;min-height:300px;padding-block:28px}.back{font-size:.84rem}.kicker{color:var(--mark);font-size:.85rem;overflow-wrap:anywhere}.hero h1{color:#fff5dc;max-width:16ch;margin:.15rem 0;font:750 clamp(2.25rem,6.6vw,4.55rem)/1.11 "Noto Serif CJK TC","PMingLiU",serif;overflow-wrap:anywhere}.lead{max-width:56ch;margin:.75rem 0}.question{color:var(--accent);max-width:62ch;margin:.5rem 0 .95rem}.art{position:relative;color:var(--accent);min-width:0}.art svg{display:block;width:100%}.art span{position:absolute;right:12%;bottom:6%;font-size:.78rem;letter-spacing:.2em}.content{padding-block:22px 42px}.start,.primary,.ghost,.answer,.tab{min-height:44px;padding:.48rem .82rem;border:1px solid var(--edge);border-radius:9px;font-weight:650;color:var(--light);background:var(--surface);text-align:left}.start,.primary{display:inline-flex;align-items:center;justify-content:center;color:var(--ink);background:var(--accent);border-color:var(--accent);text-decoration:none}.ghost{background:transparent}.answer[aria-pressed=true],.tab[aria-current=step]{border-color:var(--accent);color:var(--ink);background:var(--accent)}button:disabled{opacity:.55;cursor:default}button:not(:disabled):hover,.start:hover{filter:brightness(1.14)}.score{display:flex;align-items:center;gap:.65rem;justify-content:space-between;flex-wrap:wrap}.score strong{color:var(--mark)}progress{margin-left:10px;max-width:27vw;accent-color:var(--mark)}#tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:.9rem 0}.tab{font-size:.84rem;overflow-wrap:anywhere;padding:.45rem .55rem}.tab b{display:block;letter-spacing:.09em}.panel{padding:clamp(15px,3.8vw,34px);min-height:400px;background:var(--surface);border:1px solid var(--edge);border-radius:17px}.panel h2{margin:.2rem 0 .55rem;font-size:clamp(1.6rem,4.5vw,2.65rem);line-height:1.25;color:#fff5dc}.mode{font-size:.8rem;color:var(--mark);font-weight:750;letter-spacing:.13em}.source{border-radius:10px;background:var(--paper);color:var(--ink);padding:.75rem 1rem;white-space:pre-wrap;overflow-wrap:anywhere;margin:1rem 0}.source b{color:#703b1f}.prompt{font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:8px;margin:.6rem 0}.stack{display:grid;gap:8px}.action{display:flex;gap:.55rem;flex-wrap:wrap;margin:.75rem 0}.selected{border:1px dashed var(--edge);padding:.75rem 1rem;border-radius:8px}.selected ol{margin:.38rem 0;padding-left:1.5rem}.line{border-top:1px solid var(--edge);margin-top:1rem;padding-top:.65rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem}.feedback{margin:.6rem 0;color:var(--mark);font-weight:700}.feedback.bad{color:var(--bad)}.fine{color:var(--soft);font-size:.88rem}.pair{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;align-items:center;border:1px solid var(--edge);border-radius:9px;padding:.45rem .65rem;overflow-wrap:anywhere}.pair select,textarea{min-width:0;width:100%;background:var(--bg);color:var(--light);border:1px solid var(--edge);border-radius:7px;padding:.48rem;min-height:44px}textarea{min-height:86px;resize:vertical}.check{display:flex;gap:.52rem;align-items:flex-start;border:1px solid var(--edge);border-radius:8px;padding:.65rem}.check input{flex:none;width:20px;height:20px;accent-color:var(--accent);margin-top:.26rem}.writing{display:block;margin:.8rem 0}.writing b{display:block;margin:.25rem 0}.more{margin:1rem 0}.more details{padding:.7rem 1rem;margin:.55rem 0;background:var(--surface);border:1px solid var(--edge);border-radius:10px}.more summary{font-weight:700}.print{display:none}noscript{display:block;margin:.5rem 0;padding:.7rem;background:var(--paper);color:var(--ink)}
+@media(max-width:740px){.hero-inner{grid-template-columns:1fr;min-height:0;position:relative}.hero-inner>div:first-child{z-index:1}.art{position:absolute;right:8px;bottom:15px;width:46%;opacity:.14;pointer-events:none}#tabs{grid-template-columns:repeat(3,1fr)}}@media(max-width:420px){.pair{grid-template-columns:1fr}}@media(max-width:330px){#tabs{grid-template-columns:repeat(2,1fr)}}@media print{body{color:#111;background:#fff}.hero,.content,.skip{display:none!important}.print{display:block;margin:18mm}.print pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12pt/1.6 sans-serif}}
+</style></head>
+<body data-theme="forest"><a class="skip" href="#mission">跳至任務</a>
+<header class="hero"><div class="wrap hero-inner"><div><a class="back" href="../index.html">← 全套教材目錄</a><p class="kicker">新課綱講義 ／ 108 B2 CH1 講義.doc</p><h1>帝國的控制面板</h1><p class="lead">你接手跨朝代制度檔案館。館長要你查明：誰決策、誰執行、誰能擋下一份文件？</p><p class="question"><b>探究問題</b>　統治者如何取得與維持權威？權力集中後，為何仍需要分工和監督？</p><a class="start" href="#mission">開始調查 ↓</a></div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 360 240"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" stroke="currentColor" opacity=".18" fill="none"/></pattern></defs><rect width="360" height="240" rx="22" fill="url(#grid)"/><g fill="none" stroke="currentColor"><path d="M40 180L112 61l83 47 111-51M50 209l124-61 122 28M112 61l61 87 132-91" stroke-width="1.5" stroke-dasharray="4 6"/><circle cx="183" cy="121" r="78" opacity=".4"/><circle cx="183" cy="121" r="62" opacity=".35"/><path d="M183 32l9 79 81 10-81 9-9 79-10-79-80-9 80-10z" opacity=".5"/></g><g fill="currentColor"><circle cx="40" cy="180" r="5"/><circle cx="112" cy="61" r="7"/><circle cx="195" cy="108" r="5"/><circle cx="306" cy="57" r="7"/><circle cx="174" cy="148" r="7"/><circle cx="296" cy="176" r="5"/></g></svg><span>檔案 11</span></div></div></header>
+<main class="wrap content"><noscript>請下載並使用 Chrome、Edge 或 Safari 開啟。瀏覽器需允許 JavaScript 才能作答。</noscript>
+<div class="score"><div><strong id="meter" aria-live="polite">已完成 0 / 6 站</strong><progress id="progress" max="6" value="0" aria-label="學習進度"></progress></div><button class="ghost" type="button" id="reset">重啟本課</button></div>
+<nav id="tabs" aria-label="任務導覽"></nav>
+<section class="panel" id="mission" tabindex="-1" aria-labelledby="station-title"></section>
+<aside class="more">
+<details><summary>教師帶課建議</summary><p>__TEACHER__</p><p>建議雙人合作：一人操作，一人讀材料並說明判斷。第 6 站不自動評分，適合交互檢視「主張、證據、史料侷限」。</p></details>
+<details><summary>教材來源</summary><p>題目與史料卡依原講義改寫。教學情境與合成案例會標明，不當作真實史料。</p><p><a href="https://drive.google.com/open?id=1K7wH-HhdalumJ-KunJQ068_hklwSe7rL" rel="noopener noreferrer" target="_blank">開啟 Google Drive 原講義（需要原始權限）</a></p></details>
+</aside><p id="privacy" class="fine">離線使用，不需登入、不傳送答案。能否保留進度取決於瀏覽器的本機儲存設定。</p>
+</main><section class="print"><h1>帝國的控制面板｜探究紀錄</h1><pre id="print-out"></pre></section>
+<script>const LESSON={"title": "帝國的控制面板", "hook": "你接手跨朝代制度檔案館。館長要你查明：誰決策、誰執行、誰能擋下一份文件？", "question": "統治者如何取得與維持權威？權力集中後，為何仍需要分工和監督？", "teacher": "先區分「天下」等古人語彙與現代國家概念。制度名稱循講義，功能配對是簡化，不應把不同時代的同名職位當成相同，更不要把選才描述成完全平等。", "tasks": [{"kind": "choice", "title": "別把古地圖當現代國界", "prompt": "面對「中國」一詞在西周及後世的不同用法，哪個研究做法最可靠？", "source": "講義緒論要求區分「中國」早期語義與今日國家的用法，並把討論從單一國別史延伸到東亞。", "hint": "先問材料是誰在什麼時代寫下來的。", "feedback": "詞語的地理與政治涵義會變；不能用今天的國界倒推古人的每一次用語。", "options": ["把所有古文的「中國」直接畫成現代邊界", "比對各時期用例的指涉，並保留地理和政治語境", "只用離現在最近的版本修正所有古文"], "answer": 1}, {"kind": "pairs", "title": "行政中心的職掌卡", "prompt": "分清講義列出的隋唐三省工作。", "source": "講義以三省分掌決策擬議、審駁與執行，說明行政流程如何分工。", "hint": "「擬得到」不等於「核得過」或「辦得到」。", "feedback": "三省職掌可看出決策、覆核與執行之間的分工，但都還在皇帝主導的體制內。", "pairs": [["中書省", "擬議決策"], ["門下省", "審核與封駁"], ["尚書省", "執行政務"]]}, {"kind": "pick", "title": "比較兩種地方管理", "prompt": "兩項描述最能區分西周封建與秦郡縣的是哪些？", "source": "講義說西周封君承擔義務，在封土保有高度自治和世襲權；論述郡縣時，則指出國家直接掌握戶籍、稅役資訊。", "hint": "找出行政官的來源、地方權力的延續方式。", "feedback": "宗族封君的世襲自治，與中央任命、直接掌握戶籍的郡縣體制有別。", "options": ["兩制都由地方把官位永久世襲給後代", "西周封君在所領土地具有較大的內政自主", "秦郡縣強化中央對地方、人戶與稅役的管控", "郡縣制讓中央不再接觸地方"], "answers": [1, 2]}, {"kind": "order", "title": "制度長卷翻頁", "prompt": "將四個講義案例依朝代先後排列。", "source": "從封建與郡縣，講義比較了北宋因應地方武力和明初改造中央官制。", "hint": "北宋與明不可調換；郡縣體制的案例指秦統一後。", "feedback": "這是相隔數代的案例序列，不代表中間制度沒有反覆。", "items": ["西周以封國治理擴大的領土", "秦統一後推行郡縣治理", "北宋落實強幹弱枝", "明初廢除宰相"]}, {"kind": "choice", "title": "選官門開了多少？", "prompt": "講義從宋代科舉談至地方士紳。哪個結論最值得保留？", "source": "講義指出科舉是國家取才機制，也要求比較改革影響與士紳在明清地方社會的正負作用。", "hint": "覺得制度更開放時，也要問準備資源與地方權力是否平均。", "feedback": "擴大選官途徑不表示所有人起點相同；功名也可能成為地方影響力的來源。", "options": ["科舉使教育資源公平到不必再研究", "一切地方社會事務從此由中央直接承辦", "考試制度改變取才機制，但功名與地方資源仍會形塑權力"], "answer": 2}], "evidence": ["西周封君常世襲並保有較大的地方內政權。", "郡縣治理與編戶齊民讓中央掌握稅役所需資訊。", "隋唐三省分工，不等於現代權力分立。", "北宋以強幹弱枝回應地方武權問題。", "明初廢宰相後，中央政務仍需要處理與傳達。"], "exitPrompt": "用兩則材料比較不同時代如何兼顧中央控制與行政分工；指出只看官制條文仍不知道哪項實際運作。", "id": 10};</script><script>'use strict';
+const $=i=>document.getElementById(i);
+const names={choice:'史料判讀',order:'時序拼圖',pairs:'線索配對',pick:'證據篩選'};
+const K='ylsh-history-inquiry-2026-'+LESSON.id;
+const create=()=>({at:0,done:[],values:{},checked:{},evidence:[],claim:'',limit:''});
+let state=create(), persist=true;
+function storageFailed(){persist=false;$('privacy').textContent='本機儲存不可用：仍可離線操作，關閉前可列印或儲存 PDF。答案不會送出。';}
+try{const raw=JSON.parse(localStorage.getItem(K));if(raw&&Number.isInteger(raw.at)&&raw.at>=0&&raw.at<=5&&Array.isArray(raw.done)&&raw.values&&raw.checked&&Array.isArray(raw.evidence)){state={...state,...raw};}}catch{storageFailed();}
+function save(){if(persist){try{localStorage.setItem(K,JSON.stringify(state));}catch{storageFailed();}}}
+const h=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const same=(x,y)=>Array.isArray(x)&&Array.isArray(y)&&x.length===y.length&&x.every((v,i)=>v===y[i]);
+const ids=n=>Array.from({length:n},(_,i)=>i);
+const perm=(n,seed)=>{const a=ids(n);let k=seed>>>0;for(let i=n-1;i>0;i--){k=(Math.imul(k,1664525)+1013904223)>>>0;const j=k%(i+1);[a[i],a[j]]=[a[j],a[i]];}return same(a,ids(n))?a.slice(1).concat(a[0]):a;};
+const btn=(a,v,t,css='answer',extras='')=>'<button class="'+css+'" type="button" data-act="'+a+'" data-val="'+h(v)+'" '+extras+'>'+t+'</button>';
+const pressed=b=>'aria-pressed="'+Boolean(b)+'"';
+const enough=()=>state.evidence.length>=2&&state.claim.trim().length>=8&&state.limit.trim().length>=8;
+function mark(i){if(!state.done.includes(i))state.done.push(i);}
+function test(t,val){
+ if(t.kind==='choice')return val===t.answer;
+ if(t.kind==='order')return same(val,ids(t.items.length));
+ if(t.kind==='pick')return Array.isArray(val)&&same([...val].sort((a,b)=>a-b),[...t.answers].sort((a,b)=>a-b));
+ if(t.kind==='pairs')return same(val,ids(t.pairs.length));
+ return false;
+}
+function usable(t,v){if(t.kind==='choice')return Number.isInteger(v);if(t.kind==='order')return v?.length===t.items.length;if(t.kind==='pick')return v?.length>0;if(t.kind==='pairs')return v?.length===t.pairs.length&&v.every(x=>Number.isInteger(x)&&x>=0);}
+function exercise(t,i){
+ const v=state.values[i], seq=Array.isArray(v)?v:[], seed=Number(LESSON.id)*91+i*831+519, result=state.checked[i];
+ let widget='';
+ if(t.kind==='choice'||t.kind==='pick'){
+  widget=(t.kind==='pick'?'<p class="fine">可複選。再按一次已選的選項可取消。</p>':'')+'<div class="grid" role="group" aria-label="作答選項">'+perm(t.options.length,seed).map(j=>btn(t.kind,j,h(t.options[j]),'answer',pressed(t.kind==='choice'?v===j:seq.includes(j)))).join('')+'</div>';
+ } else if(t.kind==='order'){
+  widget='<p class="fine">依序按下卡片。不必拖曳，可用鍵盤操作。</p><div class="grid">'+perm(t.items.length,seed).map(j=>btn('order',j,h(t.items[j]),'answer',seq.includes(j)?'disabled':'')).join('')+'</div><div class="selected"><strong>你的排序</strong>'+(seq.length?'<ol>'+seq.map(j=>'<li>'+h(t.items[j])+'</li>').join('')+'</ol>':'<p class="fine">尚未選擇</p>')+'</div>';
+ } else {
+  widget='<p class="fine">替每一列選出對應線索，配好後再檢查。</p><div class="stack">'+t.pairs.map(([l],j)=>'<label class="pair"><b>'+h(l)+'</b><select data-pair="'+j+'" aria-label="'+h(l)+'的對應線索"><option value="">選擇對應線索</option>'+perm(t.pairs.length,seed+j*315).map(k=>'<option value="'+k+'" '+(seq[j]===k?'selected':'')+'>'+h(t.pairs[k][1])+'</option>').join('')+'</select></label>').join('')+'</div>';
+ }
+ return '<div class="source"><b>史料卡／教學材料</b><br>'+h(t.source)+'</div><p class="prompt">'+h(t.prompt)+'</p>'+widget+'<div class="action">'+btn('check','','檢查判斷','primary',usable(t,v)?'':'disabled')+(t.kind==='order'?btn('undo','','撤回上一張','ghost',seq.length?'':'disabled'):'')+'</div>'+
+ '<div id="feedback" aria-live="polite">'+(typeof result==='boolean'?'<p class="feedback'+(result?'':' bad')+'">'+(result?'✓ ':'再試一次：')+h(result?t.feedback:t.hint)+'</p>':'')+'</div>';
+}
+function diary(){
+ return '<p class="prompt">'+h(LESSON.exitPrompt)+'</p><p class="fine">至少選兩則，並在兩欄各寫至少 8 字。不要填姓名、地址或其他個資。這一站只做自我檢查，不評歷史解釋的正誤。</p><div class="stack">'+
+ LESSON.evidence.map((x,i)=>'<label class="check"><input type="checkbox" data-evidence="'+i+'" '+(state.evidence.includes(i)?'checked':'')+'><span>'+h(x)+'</span></label>').join('')+'</div>'+
+ '<label class="writing" for="claim"><b>我的主張與證據</b><textarea id="claim" maxlength="1400" placeholder="我的主張是……，因為證據甲指出……，證據乙顯示……">'+h(state.claim)+'</textarea></label>'+
+ '<label class="writing" for="limit"><b>這些材料還不能證明什麼？</b><textarea id="limit" maxlength="700" placeholder="還無法確定……，我想再找……">'+h(state.limit)+'</textarea></label>'+
+ '<div class="action">'+btn('finish','','檢查並完成探究','primary')+btn('print','','列印／儲存 PDF','ghost')+'</div><p class="feedback" id="diary-msg" aria-live="polite">'+(state.done.includes(5)?'✓ 探究紀錄已完成，可以和同桌交換閱讀。':'')+'</p>';
+}
+const tabs=LESSON.tasks.map(t=>t.title).concat('探究紀錄');
+$('tabs').innerHTML=tabs.map((t,i)=>btn('go',i,'<b></b>'+h(t),'tab')).join('');
+function status(){
+ $('progress').value=state.done.length;$('meter').textContent='已完成 '+state.done.length+' / 6 站'+(state.done.length===6?'｜探究完成':'');
+ [...$('tabs').querySelectorAll('button')].forEach((b,i)=>{if(i===state.at)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.querySelector('b').textContent=state.done.includes(i)?'✓':'0'+(i+1);});
+}
+function draw(focus=false,a='',v=''){
+ const i=state.at,t=LESSON.tasks[i];
+ $('mission').innerHTML='<div class="mode">第 0'+(i+1)+' 站 ／ '+(t?names[t.kind]:'主張＋證據＋侷限')+'</div><h2 id="station-title">'+h(tabs[i])+'</h2>'+
+ (t?exercise(t,i):diary())+'<div class="line"><span class="fine">'+(state.done.includes(i)?'✓ 本站已完成':'可先探索其他站，再回來修改判斷。')+'</span><div class="action">'+
+ (i>0?btn('go',i-1,'← 上一站','ghost'):'')+(i<5?btn('go',i+1,'下一站 →','primary'):'')+'</div></div>';
+ status();
+ if(focus)$('mission').focus();
+ else if(a){const all=[...$('mission').querySelectorAll('[data-act]')];const b=all.find(el=>el.dataset.act===a&&el.dataset.val===v&&!el.disabled)||all.find(el=>!el.disabled&&[a,'check','undo'].includes(el.dataset.act));if(b)b.focus({preventScroll:true});}
+}
+function change(act,v) {
+ const i=state.at,t=LESSON.tasks[i], j=Number(v);
+ if(act==='go'){if(Number.isInteger(j)&&j>=0&&j<=5){state.at=j;save();draw(true);}return;}
+ if(act==='finish'){
+  if(enough()){mark(5);save();draw(false,act,v);$('diary-msg').textContent='✓ 結構已齊。再讀一遍，看看每則證據怎樣支持主張。';}
+  else $('diary-msg').textContent='請選至少兩則證據，並寫完兩個欄位。';
+  return;
+ }
+ if(act==='print'){
+  const txt=state.evidence.map(j=>'• '+LESSON.evidence[j]).join('\n');
+  $('print-out').textContent='探究問題：'+LESSON.question+'\n完成站數：'+state.done.length+'／6\n\n證據\n'+txt+'\n\n結論\n'+state.claim+'\n\n材料的侷限\n'+state.limit;window.print();return;
+ }
+ if(!t)return;
+ const old=state.values[i], seq=Array.isArray(old)?old:[];
+ if(act==='check'){if(usable(t,old)){state.checked[i]=test(t,old);if(state.checked[i])mark(i);}}
+ else{
+  delete state.checked[i];
+  if(act==='choice')state.values[i]=j;
+  if(act==='order'&&!seq.includes(j))state.values[i]=[...seq,j];
+  if(act==='undo')state.values[i]=seq.slice(0,-1);
+  if(act==='pick')state.values[i]=seq.includes(j)?seq.filter(x=>x!==j):[...seq,j];
+ }
+ save();draw(false,act,v);
+}
+for(const k of ['tabs','mission'])$(k).addEventListener('click',e=>{const b=e.target.closest('button[data-act]');if(b)change(b.dataset.act,b.dataset.val);});
+$('mission').addEventListener('change',e=>{
+ const t=e.target,i=state.at;
+ if(t.hasAttribute('data-pair')){
+   const task=LESSON.tasks[i], seq=Array.isArray(state.values[i])?[...state.values[i]]:Array(task.pairs.length).fill(-1);
+   seq[Number(t.dataset.pair)]=t.value===''?-1:Number(t.value);
+   state.values[i]=seq;delete state.checked[i];save();
+   $('feedback').textContent='';const b=$('mission').querySelector('[data-act="check"]');b.disabled=!usable(task,seq);
+ }
+ if(t.hasAttribute('data-evidence')){const j=Number(t.dataset.evidence);
+  state.evidence=t.checked?[...new Set([...state.evidence,j])]:state.evidence.filter(i=>i!==j);save();}
+});
+$('mission').addEventListener('input',e=>{if(e.target.id==='claim'||e.target.id==='limit'){state[e.target.id]=e.target.value;save();}});
+$('reset').addEventListener('click',()=>{if(window.confirm('清除這一課的本機進度及探究紀錄？')){state=create();save();draw(true);}});
+draw();
+</script></body></html>
